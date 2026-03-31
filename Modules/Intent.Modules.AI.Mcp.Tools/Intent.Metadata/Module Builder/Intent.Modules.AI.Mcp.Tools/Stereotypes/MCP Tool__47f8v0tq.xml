@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<stereotypeDefinition id="5905583d-bcae-4f2c-8f53-8b0e16eef2ba" version="3.1.0">
+  <name>MCP Tool</name>
+  <targetMode>of-type</targetMode>
+  <targetTypes>
+    <type id="04e12b51-ed12-42a3-9667-a6aa81bb6d10">Class</type>
+  </targetTypes>
+  <targetReferenceTypes />
+  <applyMode>manually</applyMode>
+  <icon type="CharacterBox" source="M|#AB47BC" />
+  <displayIcon>false</displayIcon>
+  <displayIconFunction>return true;</displayIconFunction>
+  <displayFunction />
+  <displayAsAnnotation>false</displayAsAnnotation>
+  <displayAsText>true</displayAsText>
+  <autoAdd>false</autoAdd>
+  <allowMultipleApplies>false</allowMultipleApplies>
+  <parentFolderId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</parentFolderId>
+  <order>0</order>
+  <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+  <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+  <properties />
+</stereotypeDefinition>

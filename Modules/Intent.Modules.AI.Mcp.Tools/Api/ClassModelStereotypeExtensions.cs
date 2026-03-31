@@ -1,0 +1,55 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using Intent.Metadata.Models;
+using Intent.Modelers.Domain.Api;
+using Intent.Modules.Common;
+using Intent.RoslynWeaver.Attributes;
+
+[assembly: DefaultIntentManaged(Mode.Fully)]
+[assembly: IntentTemplate("Intent.ModuleBuilder.Templates.Api.ApiElementModelExtensions", Version = "1.0")]
+
+namespace Intent.Modules.AI.Mcp.Tools.Api
+{
+    public static class ClassModelStereotypeExtensions
+    {
+        public static MCPTool GetMCPTool(this ClassModel model)
+        {
+            var stereotype = model.GetStereotype(MCPTool.DefinitionId);
+            return stereotype != null ? new MCPTool(stereotype) : null;
+        }
+
+
+        public static bool HasMCPTool(this ClassModel model)
+        {
+            return model.HasStereotype(MCPTool.DefinitionId);
+        }
+
+        public static bool TryGetMCPTool(this ClassModel model, out MCPTool stereotype)
+        {
+            if (!HasMCPTool(model))
+            {
+                stereotype = null;
+                return false;
+            }
+
+            stereotype = new MCPTool(model.GetStereotype(MCPTool.DefinitionId));
+            return true;
+        }
+
+        public class MCPTool
+        {
+            private IStereotype _stereotype;
+            public const string DefinitionId = "5905583d-bcae-4f2c-8f53-8b0e16eef2ba";
+
+            public MCPTool(IStereotype stereotype)
+            {
+                _stereotype = stereotype;
+            }
+
+            public string Name => _stereotype.Name;
+
+        }
+
+    }
+}
