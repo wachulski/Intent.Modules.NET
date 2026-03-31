@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using Intent.Engine;
 using Intent.Metadata.Models;
+using Intent.Modelers.Domain.Api;
 using Intent.Modelers.Services.Api;
 using Intent.Modules.AI.Mcp.Tools.Api;
 using Intent.Modules.Common;
@@ -36,8 +37,11 @@ namespace Intent.Modules.AI.Mcp.Tools.Templates.McpToolClass
         [IntentManaged(Mode.Merge, Body = Mode.Ignore, Signature = Mode.Fully)]
         public override IEnumerable<IMcpToolContainerModel> GetModels(IApplication application)
         {
-            return ArraySegment<IMcpToolContainerModel>.Empty;
-            //return _metadataManager.Services(application).GetIMcpToolContainerModels();
+            return _metadataManager.Services(application)
+                .GetServiceModels()
+                .Where(serv => serv.HasMCPTool())
+                .Select(serv => new TraditionalServiceMcpToolContainerModel(serv, application))
+                .ToList();
         }
     }
 }

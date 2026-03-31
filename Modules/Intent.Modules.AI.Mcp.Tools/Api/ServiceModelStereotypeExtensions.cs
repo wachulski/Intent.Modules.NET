@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using Intent.Metadata.Models;
-using Intent.Modelers.Domain.Api;
+using Intent.Modelers.Services.Api;
 using Intent.Modules.Common;
 using Intent.RoslynWeaver.Attributes;
 
@@ -11,21 +11,21 @@ using Intent.RoslynWeaver.Attributes;
 
 namespace Intent.Modules.AI.Mcp.Tools.Api
 {
-    public static class ClassModelStereotypeExtensions
+    public static class ServiceModelStereotypeExtensions
     {
-        public static MCPTool GetMCPTool(this ClassModel model)
+        public static MCPTool GetMCPTool(this ServiceModel model)
         {
             var stereotype = model.GetStereotype(MCPTool.DefinitionId);
             return stereotype != null ? new MCPTool(stereotype) : null;
         }
 
 
-        public static bool HasMCPTool(this ClassModel model)
+        public static bool HasMCPTool(this ServiceModel model)
         {
             return model.HasStereotype(MCPTool.DefinitionId);
         }
 
-        public static bool TryGetMCPTool(this ClassModel model, out MCPTool stereotype)
+        public static bool TryGetMCPTool(this ServiceModel model, out MCPTool stereotype)
         {
             if (!HasMCPTool(model))
             {

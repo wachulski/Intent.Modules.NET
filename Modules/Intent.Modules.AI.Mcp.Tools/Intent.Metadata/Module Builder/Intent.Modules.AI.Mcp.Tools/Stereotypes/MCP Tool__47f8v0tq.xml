@@ -3,7 +3,7 @@
   <name>MCP Tool</name>
   <targetMode>of-type</targetMode>
   <targetTypes>
-    <type id="04e12b51-ed12-42a3-9667-a6aa81bb6d10">Class</type>
+    <type id="b16578a5-27b1-4047-a8df-f0b783d706bd">Service</type>
   </targetTypes>
   <targetReferenceTypes />
   <applyMode>manually</applyMode>

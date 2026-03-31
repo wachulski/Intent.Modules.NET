@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <class id="6249a056-3313-42ee-86a2-ffd0600985fb" type="C# Template" typeId="f6456232-0f1b-4235-b5f8-b4cce548ca59">
-  <name>StartupTemplate</name>
-  <display>StartupTemplate: Single File</display>
+  <name>ProgramTemplate</name>
+  <display>ProgramTemplate: Single File</display>
   <isAbstract>false</isAbstract>
   <genericTypes />
   <typeReference id="0a759891-d51a-4897-800e-a008c3607270">

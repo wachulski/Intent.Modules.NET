@@ -16,7 +16,7 @@
       <role>Mcp.Tools.Api</role>
       <location></location>
     </template>
-    <template id="Intent.Modules.AI.Mcp.Tools.StartupTemplate" externalReference="6249a056-3313-42ee-86a2-ffd0600985fb">
+    <template id="Intent.Modules.AI.Mcp.Tools.ProgramTemplate" externalReference="6249a056-3313-42ee-86a2-ffd0600985fb">
       <config>
         <add key="ClassName" description="Class name formula override (e.g. '${Model.Name}')" />
         <add key="Namespace" description="Class namespace formula override (e.g. '${Project.Name}'" />
