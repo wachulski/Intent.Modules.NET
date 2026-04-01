@@ -2,7 +2,7 @@
 <package>
   <id>Intent.Modules.AI.Mcp.Tools</id>
   <version>0.0.1</version>
-  <supportedClientVersions>[4.4.0-a,5.0.0)</supportedClientVersions>
+  <supportedClientVersions>[4.6.0,5.0.0)</supportedClientVersions>
   <summary>MCP Tools support for domain or service operations.</summary>
   <description>MCP Tools support for domain or service operations.</description>
   <authors>Intent.Modules.NET</authors>
@@ -13,16 +13,8 @@
         <add key="ClassName" description="Class name formula override (e.g. '${Model.Name}')" />
         <add key="Namespace" description="Class namespace formula override (e.g. '${Project.Name}'" />
       </config>
-      <role>Mcp.Tools.Api</role>
-      <location></location>
-    </template>
-    <template id="Intent.Modules.AI.Mcp.Tools.ProgramTemplate" externalReference="6249a056-3313-42ee-86a2-ffd0600985fb">
-      <config>
-        <add key="ClassName" description="Class name formula override (e.g. '${Model.Name}')" />
-        <add key="Namespace" description="Class namespace formula override (e.g. '${Project.Name}'" />
-      </config>
-      <role>Mcp.Tools.Api</role>
-      <location></location>
+      <role>Application</role>
+      <location>McpTools</location>
     </template>
   </templates>
   <decorators></decorators>

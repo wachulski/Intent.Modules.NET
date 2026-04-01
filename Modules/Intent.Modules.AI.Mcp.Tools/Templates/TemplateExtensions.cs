@@ -1,7 +1,6 @@
 using System.Collections.Generic;
 using Intent.Modules.AI.Mcp.Tools.Api;
 using Intent.Modules.AI.Mcp.Tools.Templates.McpToolClass;
-using Intent.Modules.AI.Mcp.Tools.Templates.Program;
 using Intent.Modules.Common.Templates;
 using Intent.RoslynWeaver.Attributes;
 
@@ -21,11 +20,6 @@ namespace Intent.Modules.AI.Mcp.Tools.Templates
         public static string GetMcpToolClassTemplateName(this IIntentTemplate template, IMcpToolContainerModel model)
         {
             return template.GetTypeName(McpToolClassTemplate.TemplateId, model);
-        }
-
-        public static string GetProgramTemplateName(this IIntentTemplate template)
-        {
-            return template.GetTypeName(ProgramTemplate.TemplateId);
         }
 
     }

@@ -6,6 +6,7 @@ using Intent.Modules.Common;
 using Intent.Modules.Common.CSharp.Builder;
 using Intent.Modules.Common.CSharp.Templates;
 using Intent.Modules.Common.Templates;
+using Intent.Modules.Constants;
 using Intent.RoslynWeaver.Attributes;
 using Intent.Templates;
 
@@ -22,17 +23,54 @@ namespace Intent.Modules.AI.Mcp.Tools.Templates.McpToolClass
         [IntentManaged(Mode.Fully, Body = Mode.Ignore)]
         public McpToolClassTemplate(IOutputTarget outputTarget, IMcpToolContainerModel model) : base(TemplateId, outputTarget, model)
         {
+            AddUsing("ModelContextProtocol.Server");
+            AddUsing("System.ComponentModel");
+            
+            AddTypeSource(TemplateRoles.Application.Contracts.Dto, "List<{0}>");
+            AddTypeSource(TemplateRoles.Application.Command);
+            AddTypeSource(TemplateRoles.Application.Query);
+            AddTypeSource(TemplateRoles.Application.Contracts.Enum);
+            
+            FulfillsRole("Mcp.Tools.Api");
+            
             CSharpFile = new CSharpFile(this.GetNamespace(), this.GetFolderPath())
-                .AddClass($"{Model.Name}", @class =>
-                {
-                    @class.AddConstructor(ctor =>
+                .AddClass($"{Model.Name}",
+                    @class =>
                     {
-                        ctor.AddParameter("string", "exampleParam", param =>
+                        @class.AddAttribute("McpServerToolType");
+                        @class.AddConstructor();
+
+                        foreach (var operation in model.Operations)
                         {
-                            param.IntroduceReadonlyField();
-                        });
+                            @class.AddMethod(
+                                operation.ReturnType != null
+                                    ? $"Task<{GetTypeName(operation.ReturnType)}"
+                                    : "Task",
+                                operation,
+                                method =>
+                                {
+                                    method.Async();
+                                    method.AddAttribute("McpServerTool", attr =>
+                                    {
+                                        if (operation.IsReadOnly)
+                                        {
+                                            attr.AddArgument($"ReadOnly = true");
+                                        }
+                                    });
+
+                                    if (!string.IsNullOrEmpty(operation.Comment))
+                                    {
+                                        method.AddAttribute("Description",
+                                            desc => desc.AddArgument($"\"{operation.Comment}\""));
+                                    }
+
+                                    foreach (var parameter in operation.Parameters)
+                                    {
+                                        method.AddParameter(parameter);
+                                    }
+                                });
+                        }
                     });
-                });
         }
 
         [IntentManaged(Mode.Fully)]
@@ -48,6 +86,17 @@ namespace Intent.Modules.AI.Mcp.Tools.Templates.McpToolClass
         public override string TransformText()
         {
             return CSharpFile.ToString();
+        }
+
+        public CSharpStatement GetReturnStatement(IMcpToolOperationModel operationModel)
+        {
+            var resultExpression = default(string);
+            if (operationModel.ReturnType != null)
+            {
+                resultExpression = "result";
+            }
+
+            return new CSharpReturnStatement(resultExpression);
         }
     }
 }

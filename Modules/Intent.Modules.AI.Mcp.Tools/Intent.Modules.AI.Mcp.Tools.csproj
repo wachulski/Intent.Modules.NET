@@ -18,4 +18,10 @@
     <PackageReference Include="Intent.SoftwareFactory.SDK" Version="3.7.0" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Reference Include="Intent.Modules.Constants">
+      <HintPath>..\Intent.Modules.Constants\bin\Debug\net8.0\Intent.Modules.Constants.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
 </Project>

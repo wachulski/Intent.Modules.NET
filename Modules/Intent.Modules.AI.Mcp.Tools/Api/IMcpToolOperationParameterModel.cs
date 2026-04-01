@@ -2,7 +2,7 @@
 
 namespace Intent.Modules.AI.Mcp.Tools.Api;
 
-public interface IMcpToolOperationParameterModel
+public interface IMcpToolOperationParameterModel : IHasName, IHasTypeReference, IMetadataModel
 {
     //HttpInputSource? Source { get; }
     string? HeaderName { get; }
