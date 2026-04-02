@@ -23,6 +23,8 @@ namespace Intent.Modules.AI.Mcp.Tools.Templates.McpToolClass
         [IntentManaged(Mode.Fully, Body = Mode.Ignore)]
         public McpToolClassTemplate(IOutputTarget outputTarget, IMcpToolContainerModel model) : base(TemplateId, outputTarget, model)
         {
+            AddNugetDependency(NugetPackages.ModelContextProtocol(outputTarget));
+            
             AddUsing("ModelContextProtocol.Server");
             AddUsing("System.ComponentModel");
             
@@ -67,6 +69,11 @@ namespace Intent.Modules.AI.Mcp.Tools.Templates.McpToolClass
                                     foreach (var parameter in operation.Parameters)
                                     {
                                         method.AddParameter(parameter);
+                                    }
+
+                                    if (operation.ReturnType != null)
+                                    {
+                                        method.AddReturn("default");
                                     }
                                 });
                         }

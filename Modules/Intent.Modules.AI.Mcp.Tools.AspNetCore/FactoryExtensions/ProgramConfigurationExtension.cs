@@ -48,14 +48,21 @@ namespace Intent.Modules.AI.Mcp.Tools.AspNetCore.FactoryExtensions
         {
             programTemplate.CSharpFile.OnBuild(file =>
             {
+                file.AddUsing("ModelContextProtocol.Server");
                 file.AddUsing("Microsoft.Extensions.Configuration");
                 file.AddUsing("Microsoft.Extensions.Logging");
 
                 programTemplate.ProgramFile.ConfigureMainStatementsBlock(statements =>
                 {
-                    if (statements.FindStatement(p => p.ToString().Contains("var builder")) is CSharpStatement addApp)
+                    if (statements.FindStatement(p => p.ToString().Contains("var builder")) is CSharpStatement varBuilder)
                     {
-                        addApp.InsertBelow(new CSharpStatement("builder.Services.AddMcpServer().WithToolsFromAssembly();"));
+                        
+                        varBuilder.InsertBelow(new CSharpStatement("builder.Services.AddMcpServer().WithHttpTransport().WithToolsFromAssembly(typeof(ProductCatalogsService).Assembly);"));
+                    }
+                    
+                    if (statements.FindStatement(p => p.ToString().Contains("var app")) is CSharpStatement varApp)
+                    {
+                        varApp.InsertBelow(new CSharpStatement("app.MapMcp(\"mcp\");"));
                     }
                 });
             }, 30);
