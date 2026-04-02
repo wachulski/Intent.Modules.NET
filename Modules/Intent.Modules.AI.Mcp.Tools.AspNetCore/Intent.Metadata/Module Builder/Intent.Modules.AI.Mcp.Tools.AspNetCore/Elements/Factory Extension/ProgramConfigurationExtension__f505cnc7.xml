@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="196b6fbe-997c-4b99-9316-d7907d918725" type="Factory Extension" typeId="7d008e84-bb28-4b10-ba28-7439202fca76">
+  <name>ProgramConfigurationExtension</name>
+  <display>ProgramConfigurationExtension</display>
+  <isAbstract>false</isAbstract>
+  <genericTypes />
+  <isMapped>false</isMapped>
+  <parentFolderId>8657975f-b5fa-4e0b-919c-a1a63f3cbe19</parentFolderId>
+  <packageId>8657975f-b5fa-4e0b-919c-a1a63f3cbe19</packageId>
+  <packageName>Intent.Modules.AI.Mcp.Tools.AspNetCore</packageName>
+  <stereotypes />
+  <metadata />
+  <childElements />
+</class>

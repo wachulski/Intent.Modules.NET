@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="15435d9c-4984-4a2e-a103-94e5a4925ce5" type="Factory Extension" typeId="7d008e84-bb28-4b10-ba28-7439202fca76">
+  <name>ServiceContractToolExtension</name>
+  <display>ServiceContractToolExtension</display>
+  <isAbstract>false</isAbstract>
+  <genericTypes />
+  <isMapped>false</isMapped>
+  <parentFolderId>a44fc23e-45dc-4a75-9aa4-54c58f137b79</parentFolderId>
+  <packageId>a44fc23e-45dc-4a75-9aa4-54c58f137b79</packageId>
+  <packageName>Intent.Modules.AI.Mcp.Tools.Dispatch.Services</packageName>
+  <stereotypes />
+  <metadata />
+  <childElements />
+</class>

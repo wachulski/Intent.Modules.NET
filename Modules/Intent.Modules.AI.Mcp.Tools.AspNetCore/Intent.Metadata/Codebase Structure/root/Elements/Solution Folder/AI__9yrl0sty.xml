@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="01ee1c90-59d2-4cb5-9be5-9306b3cedde6" type="Solution Folder" typeId="0dc2b846-c968-49eb-99b7-8776919313a8">
+  <name>AI</name>
+  <display>AI</display>
+  <isAbstract>false</isAbstract>
+  <sort-children>by-type-then-by-name</sort-children>
+  <genericTypes />
+  <isMapped>false</isMapped>
+  <parentFolderId>ad1ceca4-a768-4be3-be00-8ba2acd4a74a</parentFolderId>
+  <packageId>268d6244-bb49-4b17-83f9-a1afd1ee2268</packageId>
+  <packageName>root</packageName>
+  <stereotypes />
+  <metadata />
+  <childElements />
+</class>

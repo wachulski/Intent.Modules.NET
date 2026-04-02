@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="7c932f27-f15d-466a-a33a-d7ddecd16914" type="NuGet Package" typeId="f747cc37-29ee-488a-8dbe-755e856a842d">
+  <name>ModelContextProtocol</name>
+  <display>ModelContextProtocol</display>
+  <isAbstract>false</isAbstract>
+  <sort-children>by-type-then-by-name</sort-children>
+  <genericTypes />
+  <isMapped>false</isMapped>
+  <parentFolderId>1bfe97f9-35eb-4aab-9e00-2946de6463f7</parentFolderId>
+  <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+  <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+  <stereotypes>
+    <stereotype stereotypeDefinitionId="265221a5-779c-46c9-a367-8b07b435803b" name="Package Settings">
+      <addedByDefault>true</addedByDefault>
+      <definitionPackageName>Intent.ModuleBuilder.CSharp</definitionPackageName>
+      <definitionPackageId>f2bfb0f7-d304-466f-b923-021d4016b48d</definitionPackageId>
+      <properties>
+        <property name="4de9cc21-d4fb-4d52-8dfd-2eb6cf267a9a" display="Friendly Name" isActive="true" />
+        <property name="67c7c4d8-40ed-48f9-a83c-985eedb32141" display="Locked" value="false" isActive="true" />
+        <property name="c166c7cf-45e3-484b-9ec5-f7300951f897" display="Private Assets" isActive="true" />
+        <property name="6bd6430c-8011-435e-bb73-6013477a875d" display="Include Assets" isActive="true" />
+      </properties>
+    </stereotype>
+  </stereotypes>
+  <metadata />
+  <childElements>
+    <childElement id="e1a00592-addb-4ed4-83dc-2a6f0fe8f312" type="Package Version" typeId="231f8cf8-517b-4801-9682-991d22f4e662">
+      <name>1.2.0</name>
+      <display>1.2.0 ( &gt;= .NETCoreApp,Version=v10.0 )</display>
+      <isAbstract>false</isAbstract>
+      <sort-children>by-type-then-by-name</sort-children>
+      <genericTypes />
+      <isMapped>false</isMapped>
+      <parentFolderId>7c932f27-f15d-466a-a33a-d7ddecd16914</parentFolderId>
+      <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+      <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+      <stereotypes>
+        <stereotype stereotypeDefinitionId="7af88c37-ce54-49fc-b577-bde869c23462" name="Package Version Settings">
+          <addedByDefault>true</addedByDefault>
+          <definitionPackageName>Intent.ModuleBuilder.CSharp</definitionPackageName>
+          <definitionPackageId>f2bfb0f7-d304-466f-b923-021d4016b48d</definitionPackageId>
+          <properties>
+            <property name="b01cea92-0ca1-4dbe-acab-d0f52b39e003" display="Minimum Target Framework" value=".NETCoreApp,Version=v10.0" isActive="true" />
+            <property name="d00692b1-6d17-4f1e-9386-a1d0d3ab7b57" display="Locked" value="false" isActive="true" />
+          </properties>
+        </stereotype>
+      </stereotypes>
+      <metadata />
+      <childElements>
+        <childElement id="f74231ec-6052-402d-886b-b91c57ce9fdf" type="NuGet Dependency" typeId="3097322a-a058-4058-beed-4fcd6272f61d">
+          <name>Microsoft.Extensions.Caching.Abstractions</name>
+          <display>Microsoft.Extensions.Caching.Abstractions (10.0.5)</display>
+          <isAbstract>false</isAbstract>
+          <value>10.0.5</value>
+          <genericTypes />
+          <isMapped>false</isMapped>
+          <parentFolderId>e1a00592-addb-4ed4-83dc-2a6f0fe8f312</parentFolderId>
+          <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+          <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+          <stereotypes />
+          <metadata />
+          <childElements />
+        </childElement>
+        <childElement id="705b8785-6f1e-4228-a660-71ecb1057575" type="NuGet Dependency" typeId="3097322a-a058-4058-beed-4fcd6272f61d">
+          <name>Microsoft.Extensions.Hosting.Abstractions</name>
+          <display>Microsoft.Extensions.Hosting.Abstractions (10.0.5)</display>
+          <isAbstract>false</isAbstract>
+          <value>10.0.5</value>
+          <genericTypes />
+          <isMapped>false</isMapped>
+          <parentFolderId>e1a00592-addb-4ed4-83dc-2a6f0fe8f312</parentFolderId>
+          <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+          <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+          <stereotypes />
+          <metadata />
+          <childElements />
+        </childElement>
+        <childElement id="275e36b7-17bb-493f-91a4-ebd9fced975a" type="NuGet Dependency" typeId="3097322a-a058-4058-beed-4fcd6272f61d">
+          <name>ModelContextProtocol.Core</name>
+          <display>ModelContextProtocol.Core (1.2.0)</display>
+          <isAbstract>false</isAbstract>
+          <value>1.2.0</value>
+          <genericTypes />
+          <isMapped>false</isMapped>
+          <parentFolderId>e1a00592-addb-4ed4-83dc-2a6f0fe8f312</parentFolderId>
+          <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+          <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+          <stereotypes />
+          <metadata />
+          <childElements />
+        </childElement>
+      </childElements>
+    </childElement>
+    <childElement id="e6434cfa-36f4-4e08-868f-fe3d2e57f40f" type="Package Version" typeId="231f8cf8-517b-4801-9682-991d22f4e662">
+      <name>1.2.0</name>
+      <display>1.2.0 ( &gt;= .NETCoreApp,Version=v9.0 )</display>
+      <isAbstract>false</isAbstract>
+      <sort-children>by-type-then-by-name</sort-children>
+      <genericTypes />
+      <isMapped>false</isMapped>
+      <parentFolderId>7c932f27-f15d-466a-a33a-d7ddecd16914</parentFolderId>
+      <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+      <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+      <stereotypes>
+        <stereotype stereotypeDefinitionId="7af88c37-ce54-49fc-b577-bde869c23462" name="Package Version Settings">
+          <addedByDefault>true</addedByDefault>
+          <definitionPackageName>Intent.ModuleBuilder.CSharp</definitionPackageName>
+          <definitionPackageId>f2bfb0f7-d304-466f-b923-021d4016b48d</definitionPackageId>
+          <properties>
+            <property name="b01cea92-0ca1-4dbe-acab-d0f52b39e003" display="Minimum Target Framework" value=".NETCoreApp,Version=v9.0" isActive="true" />
+            <property name="d00692b1-6d17-4f1e-9386-a1d0d3ab7b57" display="Locked" value="false" isActive="true" />
+          </properties>
+        </stereotype>
+      </stereotypes>
+      <metadata />
+      <childElements>
+        <childElement id="d5cf6420-f625-4e90-98e9-efc9437f9bda" type="NuGet Dependency" typeId="3097322a-a058-4058-beed-4fcd6272f61d">
+          <name>Microsoft.Extensions.Caching.Abstractions</name>
+          <display>Microsoft.Extensions.Caching.Abstractions (10.0.5)</display>
+          <isAbstract>false</isAbstract>
+          <value>10.0.5</value>
+          <genericTypes />
+          <isMapped>false</isMapped>
+          <parentFolderId>e6434cfa-36f4-4e08-868f-fe3d2e57f40f</parentFolderId>
+          <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+          <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+          <stereotypes />
+          <metadata />
+          <childElements />
+        </childElement>
+        <childElement id="20abaeeb-3f58-4d7e-b54f-8ea803716eab" type="NuGet Dependency" typeId="3097322a-a058-4058-beed-4fcd6272f61d">
+          <name>Microsoft.Extensions.Hosting.Abstractions</name>
+          <display>Microsoft.Extensions.Hosting.Abstractions (10.0.5)</display>
+          <isAbstract>false</isAbstract>
+          <value>10.0.5</value>
+          <genericTypes />
+          <isMapped>false</isMapped>
+          <parentFolderId>e6434cfa-36f4-4e08-868f-fe3d2e57f40f</parentFolderId>
+          <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+          <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+          <stereotypes />
+          <metadata />
+          <childElements />
+        </childElement>
+        <childElement id="ef38f0bd-e804-451e-a9b8-b218f53ed641" type="NuGet Dependency" typeId="3097322a-a058-4058-beed-4fcd6272f61d">
+          <name>ModelContextProtocol.Core</name>
+          <display>ModelContextProtocol.Core (1.2.0)</display>
+          <isAbstract>false</isAbstract>
+          <value>1.2.0</value>
+          <genericTypes />
+          <isMapped>false</isMapped>
+          <parentFolderId>e6434cfa-36f4-4e08-868f-fe3d2e57f40f</parentFolderId>
+          <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+          <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+          <stereotypes />
+          <metadata />
+          <childElements />
+        </childElement>
+      </childElements>
+    </childElement>
+    <childElement id="8a9eeebd-41df-481a-8683-01d422605819" type="Package Version" typeId="231f8cf8-517b-4801-9682-991d22f4e662">
+      <name>1.2.0</name>
+      <display>1.2.0 ( &gt;= .NETCoreApp,Version=v8.0 )</display>
+      <isAbstract>false</isAbstract>
+      <sort-children>by-type-then-by-name</sort-children>
+      <genericTypes />
+      <isMapped>false</isMapped>
+      <parentFolderId>7c932f27-f15d-466a-a33a-d7ddecd16914</parentFolderId>
+      <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+      <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+      <stereotypes>
+        <stereotype stereotypeDefinitionId="7af88c37-ce54-49fc-b577-bde869c23462" name="Package Version Settings">
+          <addedByDefault>true</addedByDefault>
+          <definitionPackageName>Intent.ModuleBuilder.CSharp</definitionPackageName>
+          <definitionPackageId>f2bfb0f7-d304-466f-b923-021d4016b48d</definitionPackageId>
+          <properties>
+            <property name="b01cea92-0ca1-4dbe-acab-d0f52b39e003" display="Minimum Target Framework" value=".NETCoreApp,Version=v8.0" isActive="true" />
+            <property name="d00692b1-6d17-4f1e-9386-a1d0d3ab7b57" display="Locked" value="false" isActive="true" />
+          </properties>
+        </stereotype>
+      </stereotypes>
+      <metadata />
+      <childElements>
+        <childElement id="64661cf4-5db6-400a-a5fb-e1668480e888" type="NuGet Dependency" typeId="3097322a-a058-4058-beed-4fcd6272f61d">
+          <name>Microsoft.Extensions.Caching.Abstractions</name>
+          <display>Microsoft.Extensions.Caching.Abstractions (10.0.5)</display>
+          <isAbstract>false</isAbstract>
+          <value>10.0.5</value>
+          <genericTypes />
+          <isMapped>false</isMapped>
+          <parentFolderId>8a9eeebd-41df-481a-8683-01d422605819</parentFolderId>
+          <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+          <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+          <stereotypes />
+          <metadata />
+          <childElements />
+        </childElement>
+        <childElement id="9e1ceb8c-6f93-4ba9-b89b-6210c6ff0fc0" type="NuGet Dependency" typeId="3097322a-a058-4058-beed-4fcd6272f61d">
+          <name>Microsoft.Extensions.Hosting.Abstractions</name>
+          <display>Microsoft.Extensions.Hosting.Abstractions (10.0.5)</display>
+          <isAbstract>false</isAbstract>
+          <value>10.0.5</value>
+          <genericTypes />
+          <isMapped>false</isMapped>
+          <parentFolderId>8a9eeebd-41df-481a-8683-01d422605819</parentFolderId>
+          <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+          <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+          <stereotypes />
+          <metadata />
+          <childElements />
+        </childElement>
+        <childElement id="01887318-beb4-47ff-bd61-2906b54c162e" type="NuGet Dependency" typeId="3097322a-a058-4058-beed-4fcd6272f61d">
+          <name>ModelContextProtocol.Core</name>
+          <display>ModelContextProtocol.Core (1.2.0)</display>
+          <isAbstract>false</isAbstract>
+          <value>1.2.0</value>
+          <genericTypes />
+          <isMapped>false</isMapped>
+          <parentFolderId>8a9eeebd-41df-481a-8683-01d422605819</parentFolderId>
+          <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+          <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+          <stereotypes />
+          <metadata />
+          <childElements />
+        </childElement>
+      </childElements>
+    </childElement>
+    <childElement id="558c5c7f-1553-42a0-a054-e7f4ec089c09" type="Package Version" typeId="231f8cf8-517b-4801-9682-991d22f4e662">
+      <name>1.2.0</name>
+      <display>1.2.0 ( &gt;= .NETStandard,Version=v2.0 )</display>
+      <isAbstract>false</isAbstract>
+      <sort-children>by-type-then-by-name</sort-children>
+      <genericTypes />
+      <isMapped>false</isMapped>
+      <parentFolderId>7c932f27-f15d-466a-a33a-d7ddecd16914</parentFolderId>
+      <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+      <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+      <stereotypes>
+        <stereotype stereotypeDefinitionId="7af88c37-ce54-49fc-b577-bde869c23462" name="Package Version Settings">
+          <addedByDefault>true</addedByDefault>
+          <definitionPackageName>Intent.ModuleBuilder.CSharp</definitionPackageName>
+          <definitionPackageId>f2bfb0f7-d304-466f-b923-021d4016b48d</definitionPackageId>
+          <properties>
+            <property name="b01cea92-0ca1-4dbe-acab-d0f52b39e003" display="Minimum Target Framework" value=".NETStandard,Version=v2.0" isActive="true" />
+            <property name="d00692b1-6d17-4f1e-9386-a1d0d3ab7b57" display="Locked" value="false" isActive="true" />
+          </properties>
+        </stereotype>
+      </stereotypes>
+      <metadata />
+      <childElements>
+        <childElement id="483b326f-3d3a-41bc-a49f-c3a862f28e63" type="NuGet Dependency" typeId="3097322a-a058-4058-beed-4fcd6272f61d">
+          <name>Microsoft.Extensions.Caching.Abstractions</name>
+          <display>Microsoft.Extensions.Caching.Abstractions (10.0.5)</display>
+          <isAbstract>false</isAbstract>
+          <value>10.0.5</value>
+          <genericTypes />
+          <isMapped>false</isMapped>
+          <parentFolderId>558c5c7f-1553-42a0-a054-e7f4ec089c09</parentFolderId>
+          <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+          <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+          <stereotypes />
+          <metadata />
+          <childElements />
+        </childElement>
+        <childElement id="99532f8d-7328-4ae9-9345-6e80f1124202" type="NuGet Dependency" typeId="3097322a-a058-4058-beed-4fcd6272f61d">
+          <name>Microsoft.Extensions.Hosting.Abstractions</name>
+          <display>Microsoft.Extensions.Hosting.Abstractions (10.0.5)</display>
+          <isAbstract>false</isAbstract>
+          <value>10.0.5</value>
+          <genericTypes />
+          <isMapped>false</isMapped>
+          <parentFolderId>558c5c7f-1553-42a0-a054-e7f4ec089c09</parentFolderId>
+          <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+          <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+          <stereotypes />
+          <metadata />
+          <childElements />
+        </childElement>
+        <childElement id="ce8f922a-2f58-4074-a603-a98dd9f52433" type="NuGet Dependency" typeId="3097322a-a058-4058-beed-4fcd6272f61d">
+          <name>ModelContextProtocol.Core</name>
+          <display>ModelContextProtocol.Core (1.2.0)</display>
+          <isAbstract>false</isAbstract>
+          <value>1.2.0</value>
+          <genericTypes />
+          <isMapped>false</isMapped>
+          <parentFolderId>558c5c7f-1553-42a0-a054-e7f4ec089c09</parentFolderId>
+          <packageId>4c96a8d4-5549-45db-a850-d3fd79ec6b4b</packageId>
+          <packageName>Intent.Modules.AI.Mcp.Tools</packageName>
+          <stereotypes />
+          <metadata />
+          <childElements />
+        </childElement>
+      </childElements>
+    </childElement>
+  </childElements>
+</class>
